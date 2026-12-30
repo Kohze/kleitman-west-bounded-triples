@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "systems": 155,
+    "ties_at_rank_3": 38,
+    "ties_at_rank_4": 2,
+    "ties_at_rank_5": 2,
+    "ties_at_rank_6": 2
+  },
+  "small_cases": {
+    "13,73": {
+      "table": 702,
+      "tied_families": 4,
+      "value": 584
+    },
+    "15,141": {
+      "table": 1657,
+      "tied_families": 4,
+      "value": 1524
+    },
+    "20,593": {
+      "removed": 547,
+      "table": 11664,
+      "value": 11628
+    },
+    "21,593": {
+      "table": 11787,
+      "tied_families": 4,
+      "value": 11628
+    },
+    "22,715": {
+      "table": 15405,
+      "tied_families": 4,
+      "value": 15083
+    },
+    "23,853": {
+      "table": 19332,
+      "tied_families": 4,
+      "value": 19264
+    },
+    "24,1008": {
+      "table": 24267,
+      "tied_families": 4,
+      "value": 24267
+    }
+  }
+}

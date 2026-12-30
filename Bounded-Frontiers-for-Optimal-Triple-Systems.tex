@@ -11,7 +11,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\color{ink}Bounded frontiers for triples}
 \fancyhead[R]{\small\color{sea}Kleitman--West problem}
-\fancyfoot[L]{\footnotesize\color{ink}Research preprint v1.1.0\quad 30 December 2026}
+\fancyfoot[L]{\footnotesize\color{ink}Research preprint v1.2.0\quad 30 December 2026}
 \fancyfoot[R]{\color{ink}\thepage}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -40,7 +40,7 @@
 {\small\textsuperscript{1}Vaionex Corporation}\\[2pt]
 {\small\textsuperscript{2}Cornell University}\\[2pt]
 {\small\textit{Correspondence}\quad\href{mailto:robin@vaionex.com}{robin@vaionex.com}}}
-\date{\small\color{sea}Research preprint v1.1.0\quad 30 December 2026\vspace{-5pt}}
+\date{\small\color{sea}Research preprint v1.2.0\quad 30 December 2026\vspace{-5pt}}
 \begin{document}
 \maketitle
 \newcommand{\HH}{\mathcal H}
@@ -49,8 +49,15 @@
 We show that every shifted optimum for the edge-isoperimetric
 problem in the Johnson graph $J(n,3)$ has a bounded number
 of maximal triples and minimal missing triples, with a bound
-independent of $n$ and the family size. For every sufficiently
-large $n$ there are examples with four maximal triples. Near a complete
+independent of $n$ and the family size. For each fixed rank
+$r\ge3$, in any fixed density interval strictly above
+half, $\Omega(n^{r-1})$ sizes admit two nonisomorphic
+shifted optima. Both have $r$ maximal members, but one
+has $r$ minimal missing members and the other has $r+1$.
+We give an explicit lower bound for the count. At
+$\Omega(n^{r-1})$ sizes one can obtain three
+nonisomorphic optima, and at $\Omega(n^{r-2})$ sizes
+one can obtain four. Near a complete
 family we obtain a more explicit description. After rounding
 the cells specified by their smallest and largest letters,
 the diagram is a hook or has at most two rows. The difference
@@ -122,51 +129,216 @@ using these lifted cells. The clique difference need
 not be required to use the fixed first letters.
 \end{corollary}
 
-\paragraph{A lower bound of four.}
-For every sufficiently large $n$ the constant in
-Theorem~\ref{main} must be at least four, even for either
-frontier separately. Put $k=n-3$, $B=k-1$ and $y=2B+3$.
-Let $J$ consist of all triples on $[k]$ together with all
-triples through $1$ on $[k+2]$. It has $2B+1$ triples outside
-$[k]$. Consider the two shifted extensions
+\paragraph{Large frontiers at many sizes.}
+The following lower bound uses the exact dense
+recursion to propagate a tie in the triple problem.
+Call the ordered pair of counts (maximal members,
+minimal missing members) the frontier sizes.
+
+\begin{theorem}\label{lower}
+Fix $r\ge3$ and $1/2<\alpha<\beta<1$. Write
+$N_r(n;\alpha,\beta)$ for the number of sizes in
+$[\alpha\binom nr,\beta\binom nr]$ admitting two shifted
+optima with distinct letter-frequency multisets and
+frontier sizes $(r,r)$ and $(r,r+1)$ respectively.
+Put
+\[
+ a_3=\tfrac18,\qquad
+ a_r=\frac{a_{r-1}}{r-1}\left(1-2^{-(r-2)/(r-1)}\right)
+ \quad(r\ge4).
+\]
+Then
+\[
+ \liminf_{n\to\infty}\frac{N_r(n;\alpha,\beta)}{n^{r-1}}
+ \ge a_r\big(\beta^{(r-1)/r}-\alpha^{(r-1)/r}\big).
+\]
+The same bound holds in the reflected interval
+$[1-\beta,1-\alpha]$ with the pairs $(r,r)$ and $(r+1,r)$.
+\end{theorem}
+
+\begin{proof}
+Fix $\alpha<\alpha'<\beta'<\beta$. At rank three
+choose integers
+\[
+ (\alpha')^{1/3}n\le k\le(\beta')^{1/3}n,\qquad
+ B=k-1,\qquad 2\le t\le\lfloor (B-7)/4\rfloor .
+\]
+Here $n-k\ge4$ for all large $n$. Let $J$ consist of all triples on $[k]$ together
+with all triples through $1$ on $[k+2]$. It has
+$2B+1$ triples outside $[k]$. Consider the shifted
+families
 \[
  \begin{aligned}
- G&=J\cup\{(1,2,k+3),(1,3,k+3)\},\\
- X&=J\cup\{(2,3,k+1),(2,4,k+1)\}.
+ G&=J\cup\{(1,i+1,k+3):1\le i\le t\},\\
+ X&=J\cup\{(2,i+2,k+1):1\le i\le t\}.
  \end{aligned}
 \]
-Both added pairs of words have weights $k,k+1$, where
-the weight of $(i,j,l)$ is $i+j+l-6$. Summing these weights
-counts edges because every decreasing exchange stays in the
-family. In particular $e(G)=e(X)$.
+Their added words have the same weights $k+i-1$,
+where a triple has weight the sum of its letters
+less six. Thus $e(G)=e(X)$ by counting decreasing
+exchanges. The total increment is $y=2B+1+t$.
 
-To check optimality, $\binom k3/\binom n3\to1$ and
-$y=o(k^2)$. Thus \cite[Theorem 3]{Rows} reduces the
-problem to extensions of the complete family on $[k]$.
-In \cite[Theorem 2]{Frequency} we have $d=3$ and
-$y\le H_B(3)=3B+3$. After subtracting the complete score
-and $(B-1)y$ contacts the optimum is the larger of
+The density of the complete family on $[k]$ is
+greater than half by a fixed margin, and
+$y=o(k^2)$. By \cite[Theorem 3]{Rows} the
+optimization reduces to extensions of this complete
+family. In \cite[Theorem 2]{Frequency} we have
+$3\le d=n-k\le B/3$ and $y\le H_B(3)=3B+3$.
+After subtracting the complete score and $(B-1)y$,
+the optimum is the larger of
+\begin{align*}
+ L_B(y)&=2\binom B2+B-1+4(t+2)+\binom{t+2}2,\\
+ G_B(y)&=2\binom B2+2B+1+2t+\binom t2 .
+\end{align*}
+The first expression uses two full lexicographic
+rows and $t+2$ further edges. The second uses a
+complete graph on $B+2$ letters and $t$ further
+edges at a new letter, exactly the link through
+$1$ in $G$. Their difference $G_B(y)-L_B(y)$
+is $B-7-4t\ge0$. Thus $X$ is optimal
+as well. The same calculation includes the
+earlier example $k=n-3$, $t=2$ if the density
+interval is dropped.
+
+The maximal members of $X$ are
 \[
- L_B(y)=2\binom B2+B+21,\qquad
- G_B(y)=2\binom B2+2B+6 .
+ (k-2,k-1,k),\quad (1,k+1,k+2),\quad (2,t+2,k+1).
 \]
-Indeed the lexicographic link has two full rows and four
-extra edges, and the graph through $1$ in $G$ is complete
-on $B+2$ letters with two further edges at a new letter.
-Thus $G$ realizes $G_B(y)$, which wins for $B>15$.
-Consequently $X$ is optimal as well.
-
-The minimal missing triples of $X$ are exactly
+Its minimal missing triples are
 \[
  (1,2,k+3),\quad (2,3,k+2),\quad
- (2,5,k+1),\quad (3,4,k+1).
+ (2,t+3,k+1),\quad (3,4,k+1).
 \]
-To see this, sort missing triples by last letter. For $k+3$
-every pair is missing, for $k+2$ precisely the pairs avoiding
-$1$ are missing, and for $k+1$ one must also exclude
-$(2,3)$ and $(2,4)$ from those missing pairs. Complementing
-the family and reversing labels preserves optimality by regularity
-and converts these four triples into maximal ones.
+Indeed at last letter $k+1$ the allowed pairs
+contain $1$ or are $(2,i+2)$ for $1\le i\le t$.
+At $k+2$ they contain $1$, and above that no
+pair occurs. This gives both lists. For $G$ the two
+lists are respectively
+\[
+ \begin{aligned}
+ &(k-2,k-1,k),\quad (1,k+1,k+2),\quad (1,t+1,k+3),\\
+ &(2,3,k+1),\quad (1,t+2,k+3),\quad (1,2,k+4).
+ \end{aligned}
+\]
+Indeed the first two exterior layers contain exactly
+the pairs through $1$, and the third contains the
+initial $t$ such pairs. The last missing triple in
+the list is omitted if $n=k+3$. The supports of
+$G$ and $X$ have sizes $k+3$ and $k+2$. Thus the
+multisets of frequencies of letters in $[n]$ differ
+already in the multiplicity of zero. The sizes
+$\binom k3+y$ lie in separate binomial intervals
+for different $k$ and differ for different $t$ at
+the same $k$. Their densities lie in the claimed
+interval for large $n$, since they are $(k/n)^3+o(1)$.
+Also $d/B\le 2^{1/3}-1+o(1)<1/3$, as used above.
+Summing $k/4+O(1)$ choices per $k$ gives
+\[
+ \left(\tfrac18((\beta')^{2/3}-(\alpha')^{2/3})+o(1)\right)n^2.
+\]
+Let $\alpha',\beta'$ approach the original endpoints.
+
+For the induction at rank $r\ge4$, choose all
+integers $k$ with
+\[
+ (\alpha')^{1/r}n\le k\le(\beta')^{1/r}n .
+\]
+Fix $0<\delta<1/4$. For each size counted by
+$N_{r-1}(k;1/2+\delta,1-\delta)$, use each of its
+two examples $Y$ on $[k]$. Put
+\[
+ X=\binom{[k]}r\ \cup\
+ \{y\cup\{k+1\}:y\in Y\}.
+\]
+It is shifted and optimal by \cite[Theorem 1]{Dense}.
+Indeed its density is $(k/n)^r+o(1)$, hence in
+$[\alpha,\beta]$, and the link fraction stays between
+$1/2+\delta$ and $1-\delta$. Both margins are uniform.
+The largest $r$-tuple on $[k]$ remains maximal.
+Otherwise a word of $Y$ would dominate its first
+$r-1$ entries, forcing all $(r-1)$-sets of $[k-1]$
+into $Y$, contrary to the upper density bound for
+large $k$. The other maximal words are precisely
+the lifted maximal members of $Y$. The minimal
+missing words through $k+1$ on $[k+1]$ are precisely
+the lifts of its minimal missing words. Beyond
+$[k+1]$ there is exactly one further minimal missing
+word $(1,\ldots,r-1,k+2)$, since $Y$ contains the
+least word and $k+2\le n$. Both counts increase
+by one. The new letter frequencies consist of those
+of $Y$ increased by $\binom{k-1}{r-1}$, together
+with $|Y|$ and $n-k-1$ zeros. Cancelling the common
+entries shows that the two multisets remain distinct.
+In particular no permutation identifies the families.
+
+The binomial intervals for distinct $k$ are disjoint
+away from their endpoints. Thus we can sum the lower
+bounds from induction, uniformly as the smallest $k$
+tends to infinity. Using
+\[
+ \sum_k k^{r-2}
+ =\left(\frac{(\beta')^{(r-1)/r}-(\alpha')^{(r-1)/r}}{r-1}
+       +o(1)\right)n^{r-1}
+\]
+gives the claimed bound on letting $\delta\downarrow0$
+and then $\alpha',\beta'$ approach the original endpoints.
+Complementation preserves optimality by regularity
+and sends each frequency $w$ to $\binom{n-1}{r-1}-w$.
+Reversing labels after complementation makes the
+families shifted and interchanges the two frontiers.
+\end{proof}
+
+\begin{corollary}\label{multiplicity}
+In the same interval of densities above half,
+$\Omega_{r,\alpha,\beta}(n^{r-1})$ sizes admit at
+least three pairwise nonisomorphic shifted optima.
+For $\Omega_{r,\alpha,\beta}(n^{r-2})$ sizes one
+can obtain four such optima, with frontier sizes
+\[
+  (r,r+1),\quad (r,r),\quad (r,r),\quad (r,r-1).
+\]
+\end{corollary}
+
+\begin{proof}
+In the triple construction further require $t\le d-3$.
+Since $\beta<1$, this still leaves order $n$ choices
+per $k$. The third family is
+\[
+  H=J\cup\{(1,2,k+2+i):1\le i\le t\}.
+\]
+It is shifted and gives the same weights $k+i-1$.
+Its support has size $k+t+2$, strictly larger than
+either previous support. Its maximal triples are
+those of $G$ with the last one replaced by
+$(1,2,k+t+2)$. The minimal missing triples are
+$(2,3,k+1),(1,3,k+3),(1,2,k+t+3)$, since each
+further occupied layer contains just the pair $(1,2)$.
+
+When $t=2$, include also
+\[
+  Z=J\cup\{(2,3,k+1),(2,3,k+2)\}.
+\]
+Both exterior layers of $J$ contain all pairs
+through $1$, so $Z$ is shifted. The two added weights
+are unchanged. Its maximal triples are those of $X$
+with the last one replaced by $(2,3,k+2)$, and
+its only minimal missing triples are $(2,4,k+1)$
+and $(1,2,k+3)$. It has the same support as $X$.
+In $J$ each of $2,\ldots,k$ has frequency
+$f=\binom{k-1}2+2$. Among these letters exactly one
+in $X$ and two in $Z$ have frequency $f+2$. For
+large $k$ neither letter $1$ nor the exterior letters
+have this frequency, since the former has frequency
+$\binom{k+1}2$ and the latter have frequency at most
+$k+3$. Thus all four frequency multisets differ.
+
+The restriction $t=2$ leaves one size per $k$ at
+rank three. In each induction step use the same
+lifting argument as in Theorem~\ref{lower}, taking
+for instance the fixed link interval $[2/3,3/4]$.
+Each count gains a factor of order $n$, each frontier
+gains one, and the frequency multisets stay distinct.
+\end{proof}
 
 \section{A comparison of integer diagrams}
 We work at rank three. If $y=o(B)$, apply the
@@ -612,7 +784,7 @@ frontier found. It first occurs at $n=19$, $m=376$ with $6420$
 edges, in the reversed complement just described. This finite
 search gives no upper bound of four in general.
 
-The script \href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/checks/triple_shapes.py}{\texttt{triple\_shapes.py}} first constructs the
+The script \href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.2.0/checks/triple_shapes.py}{\texttt{triple\_shapes.py}} first constructs the
 actual additional triples and recounts pairs by their
 common two-set, adding contacts with the complete
 family separately. This gave 1,564 direct checks of
@@ -635,18 +807,53 @@ These comparisons test the diagram argument after
 localization. They impose no starting dimension on
 the structural result.
 
-The file \href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/lean/TripleShapes.lean}{\texttt{TripleShapes.lean}} checks the score
+The file \href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.2.0/lean/TripleShapes.lean}{\texttt{TripleShapes.lean}} checks the score
 identities, volume prices and selected inequalities
 in the proof. The structural reduction and limiting
 arguments remain on paper.
 
+The script \href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.2.0/checks/lower.py}{\texttt{lower.py}} checks
+43,309 score differences by the quasi-complete graph
+formula. It constructs both triple families at 77
+parameter choices and recounts their edges from
+pair multiplicities. Eight cases with $n\le24$
+agree with the earlier independent table of exact
+triple scores. Nine pairs of lifts at ranks four through six
+check the frontier counts, frequency multisets and score
+identity.
+The finite tests do not establish the asymptotic
+optimality of the lifts.
+The additional file
+\href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.2.0/lean/TieLifts.lean}{\texttt{TieLifts.lean}}
+checks the equal weights, the gap arithmetic, cancellation
+for the lifted frequency multisets and the coefficient in
+the base count. The extremal and asymptotic arguments of
+Theorem~\ref{lower} are not formalized.
+
+\paragraph{Two finite comparisons.}
+The program
+\href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.2.0/checks/multiplicity.py}{\texttt{multiplicity.py}}
+tests 155 systems, including six four-way ties after
+lifting. For $(n,k,t)=(24,19,2)$ the four systems
+of Corollary~\ref{multiplicity} have 1,008 triples and
+24,267 edges, matching the supplied score table.
+
+Equal scores alone do not ensure optimality at small
+grounds. For $(n,k,t)=(20,16,2)$ the families $G,X$
+have 593 triples, more than half the graph, and
+11,628 edges. Remove from all triples the ideal
+generated by $(1,15,16)$ and $(13,14,16)$. The
+593 remaining triples have 11,664 edges, by direct
+counting. Reversal of labels makes this competitor
+shifted. These examples test finite instances only.
+
 No priority claim is made.
 
 \section*{Sources and verification}
-The \href{https://github.com/Kohze/kleitman-west-bounded-triples/releases/tag/v1.1.0}{GitHub release} includes the \href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/Bounded-Frontiers-for-Optimal-Triple-Systems.tex}{\LaTeX{} source},
-\href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/README.md}{reproduction instructions}, numerical evidence and a
-\href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/checks/replay.py}{Lean replay script}. The
-\href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/evidence/lean.txt}{kernel log} records the checks of selected
+The \href{https://github.com/Kohze/kleitman-west-bounded-triples/releases/tag/v1.2.0}{GitHub release} includes the \href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.2.0/Bounded-Frontiers-for-Optimal-Triple-Systems.tex}{\LaTeX{} source},
+\href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.2.0/README.md}{reproduction instructions}, numerical evidence and a
+\href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.2.0/checks/replay.py}{Lean replay script}. The
+\href{https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.2.0/evidence/lean.txt}{kernel log} records the checks of selected
 declarations. The main theorems rely on the written proofs.
 
 \section*{Generative AI disclosure}
@@ -665,6 +872,9 @@ signed orders fail for triples}, \href{https://github.com/Kohze/kleitman-west-tr
 in optimal Johnson families}, \href{https://github.com/Kohze/kleitman-west-common-elements/releases/tag/v1.1.0}{preprint v1.1.0}, 30 December 2026.
 \bibitem{Rows} R. Gounder and S. Schmidt, \emph{Repeated failures of
 signed orders at positive density}, \href{https://github.com/Kohze/kleitman-west-repeated-failures/releases/tag/v1.1.0}{preprint v1.1.0}, 30 December 2026.
+\bibitem{Dense} R. Gounder and S. Schmidt, \emph{Exact recursion
+at positive density in the Kleitman--West problem},
+\href{https://github.com/Kohze/kleitman-west-dense-recursion/releases/tag/v1.1.0}{preprint v1.1.0}, 30 December 2026.
 \bibitem{AFNW} B. M. \'Abrego, S. Fern\'andez-Merchant, M. G. Neubauer
 and W. Watkins, \emph{Sum of squares of degrees in a graph},
 \href{https://arxiv.org/abs/0808.2234}{arXiv:0808.2234}.

@@ -19,5 +19,13 @@ Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
 'TripleShapes.smallDisplacement' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TripleShapes.crossZero' depends on axioms: [propext, Classical.choice, Quot.sound]
 
+b8e84cafedd8c4b129a3da4cc49cdf6f45b725b8ddb2d8063d8d310559ee8142  TieLifts.lean
+'TieLifts.sameWeight' depends on axioms: [propext]
+'TieLifts.scoreGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TieLifts.allowable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TieLifts.differentLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TieLifts.baseCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 replaying CubeReview.TripleShapes
+replaying CubeReview.TieLifts
 Exit status 0

@@ -9,13 +9,14 @@ authors:
 - given-names: Samuel
   family-names: Schmidt
   affiliation: Vaionex Corporation, Cornell University
-version: 1.1.0
+version: 1.2.0
 date-released: '2026-12-30'
 repository-code: https://github.com/Kohze/kleitman-west-bounded-triples
-url: https://github.com/Kohze/kleitman-west-bounded-triples/releases/tag/v1.1.0
-abstract: Every shifted optimal triple system has bounded frontiers. The rounded diagram
-  near a complete family is a hook or consists of at most two rows. For every sufficiently
-  large dimension a shifted optimum can have four maximal triples.
+url: https://github.com/Kohze/kleitman-west-bounded-triples/releases/tag/v1.2.0
+abstract: Every shifted optimal triple system has bounded frontiers. For fixed rank
+  r at least three, in every fixed density interval strictly between one half and
+  one, at least a constant times n^(r-1) sizes admit three pairwise nonisomorphic
+  shifted optima. At least a constant times n^(r-2) sizes admit four.
 keywords:
 - Johnson graph
 - Kleitman–West problem
@@ -35,5 +36,5 @@ preferred-citation:
     affiliation: Vaionex Corporation, Cornell University
   year: 2026
   month: 12
-  url: https://github.com/Kohze/kleitman-west-bounded-triples/releases/download/v1.1.0/Bounded-Frontiers-for-Optimal-Triple-Systems.pdf
-  notes: Research preprint, version 1.1.0
+  url: https://github.com/Kohze/kleitman-west-bounded-triples/releases/download/v1.2.0/Bounded-Frontiers-for-Optimal-Triple-Systems.pdf
+  notes: Research preprint, version 1.2.0
