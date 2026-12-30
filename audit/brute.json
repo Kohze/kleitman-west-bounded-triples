@@ -1,0 +1,27 @@
+[
+  {
+    "n": 6,
+    "ideals": 66,
+    "matched_lower_half": 20
+  },
+  {
+    "n": 7,
+    "ideals": 352,
+    "matched_lower_half": 32
+  },
+  {
+    "n": 8,
+    "ideals": 2431,
+    "matched_lower_half": 54
+  },
+  {
+    "n": 9,
+    "ideals": 21760,
+    "matched_lower_half": 62
+  },
+  {
+    "n": 10,
+    "ideals": 252586,
+    "matched_lower_half": 86
+  }
+]

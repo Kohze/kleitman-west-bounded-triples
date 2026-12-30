@@ -15,7 +15,7 @@
     }
   ],
   "date": "2026-12-30",
-  "abstract": "Every shifted optimal triple system has bounded frontiers. The rounded diagram near a complete family is a hook or consists of at most two rows.",
+  "abstract": "Every shifted optimal triple system has bounded frontiers. The rounded diagram near a complete family is a hook or consists of at most two rows. For every sufficiently large dimension a shifted optimum can have four maximal triples.",
   "scope": "The asymptotic localization relies on companion preprints. The starting dimension is ineffective. The unrestricted classification of unshifted systems is outside the result.",
   "keywords": [
     "Johnson graph",
@@ -24,24 +24,24 @@
     "triple system",
     "edge isoperimetry"
   ],
-  "pages": 7,
+  "pages": 8,
   "pdf": {
     "path": "Bounded-Frontiers-for-Optimal-Triple-Systems.pdf",
-    "sha256": "a6269325f415dc1c144ad96fac9e2d60300927d1808adecebf66fb0aad591d2c",
-    "bytes": 233299
+    "sha256": "5bdf87b4047ca4536f841ce52bcabd3c9e8c68791309338d30e11f42d278246c",
+    "bytes": 243126
   },
   "tex": {
     "path": "Bounded-Frontiers-for-Optimal-Triple-Systems.tex",
-    "sha256": "93aabb7fc5c5b718316095a30f96922ca19d032e2eafd02e2983b3244a8caa13",
-    "bytes": 25917
+    "sha256": "9dbe321d9b24320468c58f2bdbce331f180ee9646cdfe653a6a5dd3290b6ca9b",
+    "bytes": 29223
   },
-  "pdf_url": "https://github.com/Kohze/kleitman-west-bounded-triples/releases/download/v1.0.0/Bounded-Frontiers-for-Optimal-Triple-Systems.pdf",
-  "tex_url": "https://github.com/Kohze/kleitman-west-bounded-triples/releases/download/v1.0.0/Bounded-Frontiers-for-Optimal-Triple-Systems.tex",
+  "pdf_url": "https://github.com/Kohze/kleitman-west-bounded-triples/releases/download/v1.1.0/Bounded-Frontiers-for-Optimal-Triple-Systems.pdf",
+  "tex_url": "https://github.com/Kohze/kleitman-west-bounded-triples/releases/download/v1.1.0/Bounded-Frontiers-for-Optimal-Triple-Systems.tex",
   "repository": "https://github.com/Kohze/kleitman-west-bounded-triples",
-  "source_directory": "https://github.com/Kohze/kleitman-west-bounded-triples/tree/v1.0.0/",
+  "source_directory": "https://github.com/Kohze/kleitman-west-bounded-triples/tree/v1.1.0/",
   "citation": "Bounded-Frontiers-for-Optimal-Triple-Systems.bib",
-  "release": "https://github.com/Kohze/kleitman-west-bounded-triples/releases/tag/v1.0.0",
-  "version": "v1.0.0",
+  "release": "https://github.com/Kohze/kleitman-west-bounded-triples/releases/tag/v1.1.0",
+  "version": "v1.1.0",
   "status": "preprint",
   "resource_type": "report",
   "ai_disclosure": "OpenAI Codex contributed substantially to the mathematical development, checking, literature search, writing, formalization and numerical tests. This preprint awaits independent mathematical and author review.",
@@ -50,13 +50,32 @@
     "TripleShapes": 17
   },
   "lean_sources": [
-    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.0.0/lean/TripleShapes.lean"
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/lean/TripleShapes.lean"
   ],
   "computations": [
-    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.0.0/checks/triple_shapes.py"
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/checks/triple_shapes.py"
   ],
   "evidence": [
-    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.0.0/evidence/lean.txt",
-    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.0.0/evidence/triple-shapes.json"
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/evidence/lean.txt",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/evidence/triple-shapes.json"
+  ],
+  "changes": "Proves a lower bound of four for each frontier separately in sufficiently large dimensions. Includes a certificate at dimension 19 and a search retaining every tie through dimension 24.",
+  "previous_release": "https://github.com/Kohze/kleitman-west-bounded-triples/releases/tag/v1.0.0",
+  "additional_checks": [
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/triple_dp.py",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/triples-24.csv",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/frontiers.py",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/frontiers-24.csv",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/ideals-24.jsonl",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/check_frontiers.py",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/frontiers.json",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/brute.py",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/brute.json",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/four.py",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/four.json",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/quick_example.py",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/upper-19-376.json",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/check_profiles.py",
+    "https://github.com/Kohze/kleitman-west-bounded-triples/blob/v1.1.0/audit/baseline/maxima_through_13.csv"
   ]
 }
