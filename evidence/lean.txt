@@ -1,0 +1,23 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+0487a5fbbd9bef4613abe78edb08ec86c4b67710cba4e91cf953a9d83a1febb9  TripleShapes.lean
+'TripleShapes.endWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.cellScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.shiftRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.columnPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.rowPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.widthMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.heightMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.nearLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.fixedPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.fixedMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.smallDisplacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleShapes.crossZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying CubeReview.TripleShapes
+Exit status 0

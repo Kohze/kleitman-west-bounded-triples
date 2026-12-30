@@ -1,0 +1,152 @@
+{
+  "actual": 1564,
+  "groups": [
+    {
+      "q": 3,
+      "B": 73,
+      "minimum": 30,
+      "diagrams": 1,
+      "residuals": 73
+    },
+    {
+      "q": 4,
+      "B": 129,
+      "minimum": 90,
+      "diagrams": 3,
+      "residuals": 387
+    },
+    {
+      "q": 5,
+      "B": 201,
+      "minimum": 612,
+      "diagrams": 11,
+      "residuals": 2211
+    },
+    {
+      "q": 6,
+      "B": 289,
+      "minimum": 30,
+      "diagrams": 24,
+      "residuals": 6936
+    },
+    {
+      "q": 7,
+      "B": 393,
+      "minimum": 30,
+      "diagrams": 47,
+      "residuals": 18471
+    },
+    {
+      "q": 8,
+      "B": 513,
+      "minimum": 30,
+      "diagrams": 84,
+      "residuals": 43092
+    },
+    {
+      "q": 9,
+      "B": 649,
+      "minimum": 30,
+      "diagrams": 143,
+      "residuals": 92807
+    },
+    {
+      "q": 10,
+      "B": 801,
+      "minimum": 30,
+      "diagrams": 230,
+      "residuals": 184230
+    },
+    {
+      "q": 11,
+      "B": 969,
+      "minimum": 30,
+      "diagrams": 356,
+      "residuals": 344964
+    },
+    {
+      "q": 12,
+      "B": 1153,
+      "minimum": 30,
+      "diagrams": 548,
+      "residuals": 631844
+    },
+    {
+      "q": 13,
+      "B": 1353,
+      "minimum": 30,
+      "diagrams": 803,
+      "residuals": 1086459
+    },
+    {
+      "q": 14,
+      "B": 1569,
+      "minimum": 30,
+      "diagrams": 1175,
+      "residuals": 1843575
+    },
+    {
+      "q": 15,
+      "B": 1801,
+      "minimum": 30,
+      "diagrams": 1677,
+      "residuals": 3020277
+    },
+    {
+      "q": 16,
+      "B": 2049,
+      "minimum": 30,
+      "diagrams": 2376,
+      "residuals": 4868424
+    },
+    {
+      "q": 17,
+      "B": 2313,
+      "minimum": 30,
+      "diagrams": 3292,
+      "residuals": 7614396
+    },
+    {
+      "q": 18,
+      "B": 2593,
+      "minimum": 30,
+      "diagrams": 4563,
+      "residuals": 11831859
+    },
+    {
+      "q": 19,
+      "B": 2889,
+      "minimum": 30,
+      "diagrams": 6193,
+      "residuals": 17891577
+    },
+    {
+      "q": 20,
+      "B": 3201,
+      "minimum": 30,
+      "diagrams": 8407,
+      "residuals": 26910807
+    },
+    {
+      "q": 21,
+      "B": 3529,
+      "minimum": 30,
+      "diagrams": 11241,
+      "residuals": 39669489
+    },
+    {
+      "q": 22,
+      "B": 3873,
+      "minimum": 30,
+      "diagrams": 14993,
+      "residuals": 58067889
+    },
+    {
+      "q": 23,
+      "B": 4233,
+      "minimum": 30,
+      "diagrams": 19759,
+      "residuals": 83639847
+    }
+  ]
+}
